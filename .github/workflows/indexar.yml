@@ -9,6 +9,11 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
+      - name: Set up Python
+        uses: actions/setup-python@v5 # (o la versión más reciente disponible)
+        with:
+          python-version: '3.12'
+          
       - name: Descargar mi código
         uses: actions/checkout@v3
 
