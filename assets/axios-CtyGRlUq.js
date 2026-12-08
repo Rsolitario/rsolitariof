@@ -1,0 +1,1 @@
+import{n as e}from"./index-7KpVXJ8Q.js";var t=e.create({baseURL:`https://rsolitario.agentecripto.store/api/`});export{t};
